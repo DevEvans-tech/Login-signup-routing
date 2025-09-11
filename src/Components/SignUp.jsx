@@ -12,9 +12,12 @@ import "./SignUpStyle.css";
 import { useNavigate } from "react-router-dom";
 
 const SignUp = () => {
-  const [fullName, setFullName] = useState();
-  const [email, setEmail] = useState();
-  const [password, setPassword] = useState();
+  const [input, setInput] = useState({
+    fullName: "",
+    email: "",
+    password: "",
+  });
+  console.log("input", input);
 
   const navigate = useNavigate();
   return (
@@ -27,8 +30,10 @@ const SignUp = () => {
               <input
                 type="text"
                 placeholder="Full Name"
-                value={fullName}
-                onChange={(e) => setFullName(e.target.value)}
+                value={input.fullName}
+                onChange={(e) =>
+                  setInput({ ...input, fullName: e.target.value })
+                }
               />
               <FaUserAlt />
             </div>
@@ -36,8 +41,8 @@ const SignUp = () => {
               <input
                 type="email"
                 placeholder="Email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                value={input.email}
+                onChange={(e) => setInput({ ...input, email: e.target.value })}
               />
               <MdEmail />
             </div>
@@ -46,13 +51,15 @@ const SignUp = () => {
               <input
                 type="password"
                 placeholder="Password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
+                value={input.password}
+                onChange={(e) =>
+                  setInput({ ...input, password: e.target.value })
+                }
               />
               <FaLock />
             </div>
 
-            <button>Sign up</button>
+            <button onClick={() => navigate("/")}>Sign up</button>
             <span>or login with social platforms</span>
             <div className="Social_icons">
               <div className="Icons">
@@ -73,8 +80,8 @@ const SignUp = () => {
         <article className="Signup_register">
           <div className="Signup_holder">
             <h1>welcome back!</h1>
-            <span>Already have an account?</span>
-            <button onClick={() => navigate("/")}>Login</button>
+            <p>Already have an account?</p>
+            <button onClick={() => navigate("/login")}>Login</button>
           </div>
         </article>
       </div>

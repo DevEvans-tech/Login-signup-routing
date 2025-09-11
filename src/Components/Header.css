@@ -1,0 +1,175 @@
+.Header_container {
+  width: 100%;
+  height: 5rem;
+  background-color: #6996ee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.Header_wrapper {
+  width: 90%;
+  height: 100%;
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Header_logo_container {
+  width: 15%;
+  height: 100%;
+  /* background-color: yellow; */
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+.Header_logo_container img {
+  width: 40%;
+  height: 70%;
+}
+
+.Header_nav_cont {
+  width: 20%;
+  height: 100%;
+  /* background-color: green; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Header_holder {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.Header_nav_cont ul li {
+  list-style-type: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+}
+
+.Header_icons_container {
+  width: 40%;
+  height: 100%;
+  /* background-color: pink; */
+  display: flex;
+  justify-content: space-between;
+}
+
+.Search_container {
+  width: 45%;
+  height: 100%;
+  /* background-color: green; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Search_wrapper {
+  width: 100%;
+  height: 30px;
+  border-radius: 15px;
+  border: 1px solid white;
+  padding: 8px;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.Search_container input {
+  width: 100%;
+  height: 15px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 16px;
+  background-color: transparent;
+}
+
+.search {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.Profile_icons {
+  width: 50%;
+  height: 100%;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 22px;
+  color: white;
+}
+
+.cart_icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.cart_icon_holder {
+}
+
+.cart_holder_text {
+  position: absolute;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  right: 0px;
+  /* bottom: 17px; */
+  /* top: 10px; */
+  bottom: 20px;
+  background-color: red;
+  width: 50%;
+  height: 75%;
+  border-radius: 50px;
+}
+
+.User_icon {
+  cursor: pointer;
+}
+
+.Menu_icon {
+  /* width: 20%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-holder {
+  width: 15%;
+  height: 100%;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-holder button {
+  width: 100%;
+  height: 50px;
+  background-color: #6996ee;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  transition: all 350ms ease-in-out;
+  font-size: 20px;
+}
+
+.btn-holder button:hover {
+  background-color: #ccd9f6;
+}

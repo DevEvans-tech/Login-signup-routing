@@ -11,9 +11,12 @@ import { MdEmail } from "react-icons/md";
 import { useNavigate, NavLink } from "react-router-dom";
 
 const Login = () => {
-  const [email, setEmail] = useState();
-  const [password, setPassword] = useState();
+  const [inputValue, setInputValue] = useState({
+    email: "",
+    password: "",
+  });
 
+  console.log("input value", inputValue);
   const navigate = useNavigate();
 
   return (
@@ -32,9 +35,10 @@ const Login = () => {
             <div className="Input_Holder">
               <input
                 type="email"
+                name="email"
                 placeholder="Email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                value={inputValue.email}
+                onChange={(e) => setInputValue({ email: e.target.value })}
               />
               <MdEmail />
             </div>
@@ -42,16 +46,17 @@ const Login = () => {
             <div className="Input_Holder">
               <input
                 type="password"
+                name="password"
                 placeholder="Password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
+                value={inputValue.password}
+                onChange={(e) => setInputValue({ password: e.target.value })}
               />
               <FaLock />
             </div>
             <NavLink to={"/forgot-password"}>
               <span>Forgot Password?</span>
             </NavLink>
-            <button onClick={() => navigate("/home")}>Login</button>
+            <button onClick={() => navigate("/")}>Login</button>
             <span>or login with social platforms</span>
             <div className="Social_icons">
               <div className="Icons">
